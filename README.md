@@ -148,3 +148,5 @@ While developing this project, I learned:
 ## 10. Author
 
 **Developed as a learning project to explore AI-powered interview preparation and resume generation using full-stack web development technologies.**
+
+Project created by Swarna Preti
